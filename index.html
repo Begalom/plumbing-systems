@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шпаргалка Plumbing systems</title>
+<meta name="claude:search" content="Study sheet for an English vocational test on plumbing systems. It shows English to German vocabulary, a model text about the water supply and drainage systems, short descriptions of water supply parts such as the water meter and check valve, and tap-to-reveal self-check questions. Explanations are in Russian, the content is in English and German.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  /* Layout idea: one narrow phone column, three numbered task blocks in exam order.
+     Color follows pipe-drawing convention: blue = clean water, brown = wastewater, red = hot water. */
+  :root {
+    --paper: #f2f5f7;
+    --surface: #ffffff;
+    --ink: #16212b;
+    --muted: #586774;
+    --line: #d3dbe2;
+    --cold: #14609f;
+    --cold-soft: #e2eef8;
+    --waste: #7b5826;
+    --waste-soft: #f4ecdc;
+    --hot: #b5382a;
+    --font-display: "Oswald", "Arial Narrow", "Roboto Condensed", sans-serif;
+    --font-body: "IBM Plex Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0f161c;
+      --surface: #18222b;
+      --ink: #e7edf2;
+      --muted: #9babb8;
+      --line: #2c3a46;
+      --cold: #73b9f0;
+      --cold-soft: #15303f;
+      --waste: #d6ac6c;
+      --waste-soft: #2f2718;
+      --hot: #f08a7d;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0f161c;
+    --surface: #18222b;
+    --ink: #e7edf2;
+    --muted: #9babb8;
+    --line: #2c3a46;
+    --cold: #73b9f0;
+    --cold-soft: #15303f;
+    --waste: #d6ac6c;
+    --waste-soft: #2f2718;
+    --hot: #f08a7d;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    margin: 0 -16px;
+    padding: 8px 16px;
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+  }
+  nav a {
+    flex: 1 0 auto;
+    text-align: center;
+    padding: 10px 14px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--cold);
+    outline-offset: 2px;
+  }
+
+  header { display: flex; flex-direction: column; gap: 10px; padding-top: 8px; }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; }
+  h1 { font-size: 34px; font-weight: 600; letter-spacing: 0.01em; }
+  h2 { font-size: 24px; font-weight: 600; }
+  h3 { font-size: 17px; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
+  p { margin: 0; }
+  .lede { color: var(--muted); }
+
+  .plan {
+    background: var(--cold-soft);
+    border-radius: 8px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .plan b { font-weight: 600; }
+
+  section { display: flex; flex-direction: column; gap: 14px; }
+  .task-head { display: flex; flex-direction: column; gap: 4px; border-top: 2px solid var(--ink); padding-top: 12px; }
+  .task-no { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+  .what { color: var(--muted); font-size: 15px; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { text-align: left; font-family: var(--font-mono); font-weight: 500; font-size: 12px; color: var(--muted); padding: 0 8px 6px 0; }
+  td { padding: 7px 8px 7px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  td:last-child, th:last-child { padding-right: 0; }
+  td:first-child { width: 46%; }
+  td:last-child { font-weight: 500; }
+
+  .pair { display: flex; flex-direction: column; gap: 2px; padding-top: 10px; border-top: 1px solid var(--line); }
+  .pair:first-of-type { border-top: 0; padding-top: 0; }
+  .pair .en { color: var(--muted); font-size: 15px; }
+  .pair .de { font-weight: 500; }
+  .note { font-size: 14px; color: var(--muted); }
+
+  .t { font-weight: 600; color: var(--cold); }
+  .drain .t { color: var(--waste); }
+
+  .chain {
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 4px;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: 13.5px;
+    line-height: 1.3;
+  }
+  .chain li { display: flex; align-items: center; gap: 4px; }
+  .chain li span { padding: 8px 12px; border-radius: 4px; background: var(--surface); border: 1px solid currentColor; }
+  .chain li:not(:last-child)::after { content: "→"; opacity: 0.7; }
+  .chain.cold { background: var(--cold-soft); color: var(--cold); }
+  .chain.waste { background: var(--waste-soft); color: var(--waste); }
+  .chain li span { color: var(--ink); border-color: transparent; }
+  .chain-label { font-size: 14px; font-weight: 600; }
+  .chain-label.cold { color: var(--cold); }
+  .chain-label.waste { color: var(--waste); }
+
+  .model p + p { margin-top: 10px; }
+
+  .part .name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .part .name strong { font-family: var(--font-display); font-size: 20px; font-weight: 600; color: var(--cold); }
+  .part.hot .name strong { color: var(--hot); }
+  .part .name span { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+  .part dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; }
+  .part dt { font-family: var(--font-mono); font-size: 12px; color: var(--muted); padding-top: 3px; }
+  .part dd { margin: 0; }
+
+  .spare { display: grid; grid-template-columns: 1fr; gap: 0; }
+  .spare div { padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  .spare div:first-child { border-top: 0; padding-top: 0; }
+  .spare b { font-weight: 600; }
+  .spare i { font-style: normal; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+
+  .frame { font-family: var(--font-mono); font-size: 14px; background: var(--cold-soft); border-radius: 6px; padding: 12px 16px; }
+
+  details {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  summary {
+    cursor: pointer;
+    padding: 12px 14px;
+    font-weight: 500;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "ответ"; font-family: var(--font-mono); font-size: 12px; color: var(--cold); flex: none; padding-top: 3px; }
+  details[open] summary::after { content: "скрыть"; color: var(--muted); }
+  details p { padding: 0 14px 12px; color: var(--ink); }
+  .quiz { display: flex; flex-direction: column; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav aria-label="Разделы">
+    <a href="#task-1">1 Перевод</a>
+    <a href="#task-2">2 Текст</a>
+    <a href="#task-3">3 Детали</a>
+    <a href="#selfcheck">Проверка</a>
+  </nav>
+
+  <header>
+    <h1>Plumbing systems</h1>
+    <p class="lede">Работа по английскому, три задания. Словарь и список слов дадут, поэтому слова зубрить не надо. Нужно помнить порядок и готовые фразы.</p>
+    <div class="plan">
+      <p><b>Сегодня, 10 минут.</b> Прочитай вслух один раз текст из задания 2 и четыре детали из задания 3.</p>
+      <p><b>Утром в дороге.</b> Пройди проверку внизу, не подглядывая. Ошибся, вернись к разделу.</p>
+      <p><b>Если запомнить только одно:</b> две цепочки из задания 2. По ним текст пишется сам.</p>
+    </div>
+  </header>
+
+  <!-- ============ TASK 1 ============ -->
+  <section id="task-1">
+    <div class="task-head">
+      <span class="task-no">Aufgabe 1</span>
+      <h2>Перевод с английского на немецкий</h2>
+      <p class="what">Дадут общий текст про plumbing system. Ниже немецкие слова так, как их использует учительница в своём переводе.</p>
+    </div>
+
+    <div class="card">
+      <h3>Слова учительницы</h3>
+      <table>
+        <thead><tr><th>EN</th><th>DE</th></tr></thead>
+        <tbody>
+          <tr><td>plumbing system</td><td>das Sanitärsystem</td></tr>
+          <tr><td>water supply (system)</td><td>die Wasserversorgung, die Versorgungsanlage</td></tr>
+          <tr><td>drainage (system)</td><td>die Abwasserentsorgung, das Entwässerungssystem</td></tr>
+          <tr><td>vent / ventilation system</td><td>die Entlüftung, das Entlüftungssystem</td></tr>
+          <tr><td>interconnected</td><td>miteinander verbunden</td></tr>
+          <tr><td>water main</td><td>die Wasserleitung, die Hauptleitung</td></tr>
+          <tr><td>well / spring</td><td>der Brunnen / die Quelle</td></tr>
+          <tr><td>drinking (potable) water</td><td>das Trinkwasser</td></tr>
+          <tr><td>under pressure</td><td>unter Druck</td></tr>
+          <tr><td>supply line</td><td>die Zuleitung</td></tr>
+          <tr><td>fixtures</td><td>Wasserentnahmestellen (Sanitärobjekte)</td></tr>
+          <tr><td>appliances</td><td>Geräte</td></tr>
+          <tr><td>sewer gases</td><td>Kanalgase</td></tr>
+          <tr><td>stack</td><td>das Fallrohr</td></tr>
+          <tr><td>drain pipes</td><td>Abflussrohre</td></tr>
+          <tr><td>wastewater</td><td>das Abwasser</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Образец перевода</h3>
+      <p class="note">Немецкие строки взяты дословно из листа учительницы. Английского оригинала в материалах нет, я восстановил его по смыслу. На работе формулировки могут отличаться.</p>
+
+      <div class="pair">
+        <span class="en">A typical plumbing system consists of three parts: the water supply, the drainage and the venting.</span>
+        <span class="de">Ein typisches Sanitärsystem besteht aus drei Teilen: der Wasserversorgung, der Abwasserentsorgung und der Entlüftung.</span>
+      </div>
+      <div class="pair">
+        <span class="en">These three parts are not separate from each other, but interconnected, and form one coherent system.</span>
+        <span class="de">Diese drei Teile sind nicht voneinander getrennt, sondern miteinander verbunden und bilden ein zusammenhängendes System.</span>
+      </div>
+      <div class="pair">
+        <span class="en">The water usually comes from a public or private water main under the street, but it can also come from a well or a spring.</span>
+        <span class="de">Das Wasser kommt normalerweise aus einer öffentlichen oder privaten Wasserleitung unter der Straße, kann aber auch aus einem Brunnen oder einer Quelle stammen.</span>
+      </div>
+      <div class="pair">
+        <span class="en">The supply system carries drinking water under pressure from the main through a large supply line into the house.</span>
+        <span class="de">Die Versorgungsanlage leitet Trinkwasser unter Druck von der Hauptleitung durch eine große Zuleitung ins Haus.</span>
+      </div>
+      <div class="pair">
+        <span class="en">From there it reaches all fixtures and appliances in the house that need water.</span>
+        <span class="de">Von dort gelangt es zu allen Wasserentnahmestellen (Sanitärobjekten) und Geräten im Haus, die Wasser benötigen.</span>
+      </div>
+      <div class="pair">
+        <span class="en">A vent system allows sewer gases to escape from the stack to the outside.</span>
+        <span class="de">Ein Entlüftungssystem ermöglicht, dass Kanalgase aus dem Fallrohr ins Freie entweichen.</span>
+      </div>
+      <div class="pair">
+        <span class="en">It also provides the correct low pressure in the drain pipes.</span>
+        <span class="de">Außerdem sorgt es für den richtigen niedrigen Druck in den Abflussrohren.</span>
+      </div>
+      <div class="pair">
+        <span class="en">The drainage system carries the used water and wastewater out of the house.</span>
+        <span class="de">Das Entwässerungssystem leitet das gebrauchte Wasser und Abwasser aus dem Haus hinaus.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TASK 2 ============ -->
+  <section id="task-2">
+    <div class="task-head">
+      <span class="task-no">Aufgabe 2</span>
+      <h2>Написать текст: water supply и drainage</h2>
+      <p class="what">Нужны вступление и объяснение двух систем. Иди по пути воды, одна станция, одно предложение.</p>
+    </div>
+
+    <div>
+      <p class="chain-label cold">Чистая вода: water supply system</p>
+    </div>
+    <ol class="chain cold">
+      <li><span>public water main</span></li>
+      <li><span>water service pipe</span></li>
+      <li><span>water meter</span></li>
+      <li><span>main shut-off valve</span></li>
+      <li><span>water supply pipes</span></li>
+      <li><span>branch supply pipes</span></li>
+      <li><span>plumbing fixtures</span></li>
+    </ol>
+    <p class="note">Отдельно: water heater греет воду и подаёт её по hot-water pipes. Backflow preventer (check valve) не пускает грязную воду назад.</p>
+
+    <div>
+      <p class="chain-label waste">Сточная вода: drainage system</p>
+    </div>
+    <ol class="chain waste">
+      <li><span>plumbing fixture</span></li>
+      <li><span>trap</span></li>
+      <li><span>drain pipes (slope)</span></li>
+      <li><span>branch drain pipes</span></li>
+      <li><span>soil stack / waste stack</span></li>
+      <li><span>building drain</span></li>
+      <li><span>building sewer</span></li>
+      <li><span>public sewer system</span></li>
+    </ol>
+
+    <div class="card model">
+      <h3>Готовый текст</h3>
+      <p class="note">Это лист учительницы с пропусками, чуть короче. Выделены ровно те слова, которые у неё были пропусками.</p>
+
+      <p>A plumbing system supplies clean water to a building and removes wastewater. It consists mainly of a <span class="t">water supply</span> system, a <span class="t">drainage</span> system and a <span class="t">ventilation</span> system.</p>
+
+      <p>First, clean water enters the building through the <span class="t">water service pipe</span>, which is connected to the public water main. A <span class="t">water meter</span> measures the amount of water used. A <span class="t">main shut-off valve</span> can stop the water supply in an emergency or during repairs. The <span class="t">water supply pipes</span> carry cold water to different parts of the building. Smaller pipes, called <span class="t">branch supply pipes</span>, carry water to <span class="t">plumbing fixtures</span> such as sinks, toilets and showers. The <span class="t">water heater</span> heats cold water and sends hot water through separate hot-water pipes. A <span class="t">backflow preventer</span> (check valve) stops contaminated water from flowing back into the clean-water supply.</p>
+
+      <p class="drain">After water has been used, it becomes wastewater. It flows away from the fixtures through <span class="t">drain pipes</span>. These pipes are installed with a slight slope so that gravity can move the water downward. Each fixture usually has a <span class="t">trap</span>. The trap holds a small amount of water and prevents <span class="t">sewer gases</span> and unpleasant smells from entering the building. The wastewater then flows through larger <span class="t">branch drain pipes</span>, which lead to a <span class="t">soil stack</span> or <span class="t">waste stack</span>. A soil pipe carries wastewater from toilets, a waste pipe from sinks and showers. Eventually, all wastewater reaches the main <span class="t">building drain</span>. From there, it flows through the <span class="t">building sewer</span> to the <span class="t">public sewer system</span>.</p>
+    </div>
+
+    <div class="card">
+      <h3>Связки и глаголы</h3>
+      <p><b>Порядок:</b> First, … / Then … / After that, … / From there, … / Eventually, …</p>
+      <p><b>Глаголы:</b> supplies, removes, enters, flows through, carries, measures, stops, heats, holds, prevents, leads to, reaches</p>
+    </div>
+  </section>
+
+  <!-- ============ TASK 3 ============ -->
+  <section id="task-3">
+    <div class="task-head">
+      <span class="task-no">Aufgabe 3</span>
+      <h2>Четыре детали water supply system</h2>
+      <p class="what">Выбираешь сам. Бери эти четыре, они самые простые и уже звучали в задании 2. Про каждую: где стоит и что делает.</p>
+    </div>
+
+    <p class="frame">The … is located … . It … . This is necessary when … .</p>
+
+    <div class="card part">
+      <div class="name"><strong>water meter</strong><span>der Wasserzähler</span></div>
+      <dl>
+        <dt>position</dt>
+        <dd>The water meter is installed in the cold-water pipe, right behind the point where the water pipe is led into the house.</dd>
+        <dt>function</dt>
+        <dd>It measures the amount of water that is delivered to the household by the waterworks.</dd>
+      </dl>
+    </div>
+
+    <div class="card part">
+      <div class="name"><strong>shut-off valve</strong><span>die Absperreinrichtung</span></div>
+      <dl>
+        <dt>position</dt>
+        <dd>It is located at the transition from the water mains to the supply pipe of the house.</dd>
+        <dt>function</dt>
+        <dd>A shut-off valve closes the pipe in case of maintenance. This is necessary when the supply pipe must be repaired.</dd>
+      </dl>
+    </div>
+
+    <div class="card part">
+      <div class="name"><strong>check valve</strong><span>der Rückflussverhinderer</span></div>
+      <dl>
+        <dt>position</dt>
+        <dd>It is located behind the water meter.</dd>
+        <dt>function</dt>
+        <dd>The check valve stops the water from flowing in the wrong direction. This can happen when there is low pressure in the supply system because of a broken pipe.</dd>
+      </dl>
+    </div>
+
+    <div class="card part hot">
+      <div class="name"><strong>water heater</strong><span>der Warmwasserbereiter</span></div>
+      <dl>
+        <dt>position</dt>
+        <dd>The water heater is usually located in the utility room, often in the cellar of the house.</dd>
+        <dt>function</dt>
+        <dd>It heats up the cold water to supply bathtubs and washbasins with warm water. This is a central water heating system.</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>Запасные, если захочется другую</h3>
+      <div class="spare">
+        <div><b>hose bib</b> <i>Außenwasserhahn</i><br>Outside the house, at the exterior wall. A faucet for cold water only. You can connect a garden hose.</div>
+        <div><b>gate valve</b> <i>Absperrschieber</i><br>A type of shut-off valve. It stops the water from flowing when the system needs to be repaired.</div>
+        <div><b>ball valve</b> <i>Kugelhahn</i><br>A quarter turn (90 degrees) shuts the pipe completely.</div>
+        <div><b>globe valve</b> <i>Absperrventil</i><br>It can be closed gradually, so it can also reduce the water flow.</div>
+      </div>
+      <p class="note">Shut-off valve это общее название. Gate, ball и globe valve его виды.</p>
+    </div>
+  </section>
+
+  <!-- ============ SELF CHECK ============ -->
+  <section id="selfcheck">
+    <div class="task-head">
+      <span class="task-no">Утром</span>
+      <h2>Проверка за пять минут</h2>
+      <p class="what">Ответь про себя, потом нажми на вопрос.</p>
+    </div>
+
+    <div class="quiz">
+      <details>
+        <summary>Из каких трёх систем состоит plumbing system?</summary>
+        <p>Water supply system, drainage system, ventilation system.</p>
+      </details>
+      <details>
+        <summary>Путь чистой воды от улицы до крана?</summary>
+        <p>Public water main → water service pipe → water meter → main shut-off valve → water supply pipes → branch supply pipes → plumbing fixtures.</p>
+      </details>
+      <details>
+        <summary>Путь сточной воды от раковины до улицы?</summary>
+        <p>Fixture → trap → drain pipes → branch drain pipes → soil stack / waste stack → building drain → building sewer → public sewer system.</p>
+      </details>
+      <details>
+        <summary>Зачем нужен trap?</summary>
+        <p>It holds a small amount of water and prevents sewer gases and unpleasant smells from entering the building.</p>
+      </details>
+      <details>
+        <summary>Почему drain pipes ставят с уклоном?</summary>
+        <p>They are installed with a slight slope so that gravity can move the water downward.</p>
+      </details>
+      <details>
+        <summary>Soil pipe и waste pipe: в чём разница?</summary>
+        <p>A soil pipe carries wastewater from toilets. A waste pipe carries wastewater from sinks, showers and other fixtures.</p>
+      </details>
+      <details>
+        <summary>Что делает check valve и когда это важно?</summary>
+        <p>It stops the water from flowing in the wrong direction. This can happen when there is low pressure in the supply system because of a broken pipe.</p>
+      </details>
+      <details>
+        <summary>Где стоит water meter и что он измеряет?</summary>
+        <p>In the cold-water pipe, right behind the point where the pipe is led into the house. It measures the amount of water delivered to the household.</p>
+      </details>
+      <details>
+        <summary>По-немецки: sewer gases, stack, fixtures, supply line?</summary>
+        <p>Kanalgase, das Fallrohr, Wasserentnahmestellen (Sanitärobjekte), die Zuleitung.</p>
+      </details>
+      <details>
+        <summary>Что делает vent system? Скажи по-немецки.</summary>
+        <p>Es ermöglicht, dass Kanalgase aus dem Fallrohr ins Freie entweichen, und sorgt für den richtigen niedrigen Druck in den Abflussrohren.</p>
+      </details>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
